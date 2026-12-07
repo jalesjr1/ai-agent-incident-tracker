@@ -32,6 +32,7 @@ def responsible_company(actor, actor_type):
     if "hugging" in a: return "Hugging Face"
     if "aws" in a or "amazon" in a or "bedrock" in a: return "AWS/Amazon"
     if "fireworks" in a: return "Fireworks AI"
+    if "alibaba" in a: return "Alibaba Cloud"
     if "manus" in a: return "Manus"
     if "storm-0940" in a or actor_type == "state-aligned-attacker":
         return "State-aligned"
